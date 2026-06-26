@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Playwrite+IT+Trad:wght@100..400&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+  <title>Portfolio de Christ-Henoc Moungabio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+   
+    <nav>
+      <ul>
+        <li><a href="#apropos">À Propos</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+     <h1>Christ-Henoc Moungabio</h1>
+    <p>Apprenant Développeur Web Full-Stack</p >
+  </header>
+
+  <main>
+    <section id="apropos">
+      <h2>À Propos de Moi</h2>
+      <p>
+        Bienvenue sur mon portfolio ! Je suis Christ-Henoc Moungabio, un apprenant en Développement Web Full-Stack passionné par l'écriture de code propre, performant et inclusif. Pour moi, le web doit être accessible à toutes et à tous, sans distinction.
+      </p>
+      <p>
+        J'accorde une importance primordiale à l'utilisation des standards du web et de la sémantique native HTML5 pour garantir une excellente expérience utilisateur et un référencement naturel optimal.
+      </p>
+      <blockquote>
+        "La puissance du Web est dans son universalité. L'accès par chacun, indépendamment de son handicap, est un aspect essentiel."
+        <br>
+        — Tim Berners-Lee, Inventeur du Web
+      </blockquote>
+    </section>
+
+    <section id="projets">
+      <h2>Mes Projets Récents</h2>
+      <p>Voici un aperçu des projets sur lesquels j'ai travaillé récemment. Chaque projet est conçu dans le respect des normes d'accessibilité.</p>
+
+      <article>
+        <header>
+          <h3>Grandes Personnalités de l'Informatique : Galerie Sémantique</h3>
+        </header>
+        <p>
+          Une encyclopédie interactive présentant les plus grandes figures de l'histoire de l'informatique (comme Bill Gates, Steve Jobs, Ada Lovelace et Alan Turing), entièrement accessible et respectueuse des standards du web.
+        </p>
+        <p>
+          Technologies utilisées : <code>HTML5 Sémantique</code>, <code>Structure Structurée</code>, et <code>Style Classless</code>.
+        </p>
+        <p>
+          <button>
+            <a href="encyclopedie.html">Explorer l'Encyclopédie</a>
+          </button>
+        </p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Me Contacter</h2>
+      <p>Vous avez un projet en tête ou vous souhaitez simplement échanger ? Remplissez ce formulaire et je vous répondrai dans les plus brefs délais.</p>
+
+      <form action="#" method="POST">
+        <fieldset>
+          <legend>Formulaire de contact</legend >
+
+          <label for="nom">Nom complet :</label>
+          <input type="text" id="nom" name="nom" required >
+
+          <label for="email">Adresse email :</label>
+          <input type="email" id="email" name="email" required  >
+
+          <label for="sujet">Sujet du message :</label>
+          <select id="sujet" name="sujet">
+            <option value="collaboration">Collaboration sur un projet</option>
+            <option value="recrutement">Opportunité professionnelle</option>
+            <option value="autre">Autre demande</option>
+          </select>
+
+          <label for="message">Votre message :</label >
+          <textarea id="message" name="message" rows="5" required  ></textarea>
+
+          <button type="submit">Envoyer le message</button >
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>2026 Christ-Henoc Moungabio. Tous droits réservés. Projet académique sur la sémantique HTML5.</p>
+  </footer>
+
+</body>
+</html>
